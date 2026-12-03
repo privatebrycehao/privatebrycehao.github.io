@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>家充</title>
+<body style="font-family:sans-serif;text-align:center;padding:48px 20px">
+<p>登录完成，正在回到家充 App…</p>
+<p><a id="a" style="font-size:18px">没有自动跳转就点这里</a></p>
+<script>
+var u = "homecharge://callback" + location.search;
+document.getElementById("a").href = u;
+location.replace(u);
+</script>
